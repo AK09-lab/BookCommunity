@@ -1,0 +1,44 @@
+/* Общий фон окна */
+.root {
+    -fx-background-color: #F4F7FB;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+/* Карточка профиля */
+.profile-card {
+    -fx-background-color: white;
+    -fx-background-radius: 20;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 5);
+    -fx-padding: 30;
+}
+
+/* Стили для текста */
+.username-label {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2C3E50;
+}
+
+.status-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #7F8C8D;
+    -fx-background-color: #ECF0F1;
+    -fx-padding: 5 15;
+    -fx-background-radius: 15;
+}
+
+/* Красивая кнопка */
+.button-primary {
+    -fx-background-color: #3498DB;
+    -fx-text-fill: white;
+    -fx-background-radius: 10;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+    -fx-transition: 0.3s;
+}
+
+.button-primary:hover {
+    -fx-background-color: #2980B9;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}

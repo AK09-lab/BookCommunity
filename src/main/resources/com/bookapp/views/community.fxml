@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="20" style="-fx-padding: 30; -fx-background-color: #1a1a2e;" xmlns:fx="http://javafx.com/fxml" fx:controller="com.bookapp.controllers.CommunityController">
+    <Label text="👥 Сообщество читателей" style="-fx-font-size: 24; -fx-text-fill: white; -fx-font-weight: bold;"/>
+
+    <ListView fx:id="userList" VBox.vgrow="ALWAYS" onMouseClicked="#onUserClick"
+              style="-fx-background-color: #16213e; -fx-control-inner-background: #16213e; -fx-text-fill: white; -fx-font-size: 16; -fx-background-radius: 10;"/>
+
+    <Label text="* Нажмите на пользователя, чтобы увидеть его книги" style="-fx-text-fill: #7f8c8d; -fx-font-style: italic;"/>
+</VBox>

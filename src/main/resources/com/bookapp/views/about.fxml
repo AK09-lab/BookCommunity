@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="15" style="-fx-padding: 30; -fx-background-color: #34495e;" xmlns:fx="http://javafx.com/fxml">
+    <Label text="Book Cloud Community" style="-fx-text-fill: white; -fx-font-size: 18; -fx-font-weight: bold;"/>
+    <Label text="Система обмена и чтения книг." style="-fx-text-fill: #ecf0f1;"/>
+    <Label text="Разработано для курса ООП (JavaFX + SQLite)" style="-fx-text-fill: #bdc3c7; -fx-font-size: 10;"/>
+</VBox>

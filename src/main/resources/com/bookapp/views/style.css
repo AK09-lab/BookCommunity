@@ -1,0 +1,72 @@
+/* Основной фон приложения (темный/синий) */
+.root {
+    -fx-background-color: #1a1a2e;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+/* ТАБЛИЦА: Делаем её белой и четкой */
+.table-view {
+    -fx-background-color: white; /* Фон самой таблицы */
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #4facfe;
+    -fx-border-width: 2;
+}
+
+/* Белый фон для ячеек */
+.table-row-cell {
+    -fx-background-color: white;
+    -fx-text-fill: #2c3e50; /* Темный текст на белом фоне */
+}
+
+.table-row-cell:filled:hover {
+    -fx-background-color: #f1f2f6;
+}
+
+.table-row-cell:filled:selected {
+    -fx-background-color: #3498db;
+}
+
+.table-row-cell:filled:selected .label {
+    -fx-text-fill: white;
+}
+
+/* Шапка таблицы */
+.table-view .column-header-background {
+    -fx-background-color: #f8f9fa;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-border-color: #dcdde1;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #2c3e50;
+    -fx-font-weight: bold;
+}
+
+/* КНОПКИ: Фиксируем размер и добавляем стиль */
+.button {
+    -fx-background-color: linear-gradient(to right, #4facfe 0%, #00f2fe 100%);
+    -fx-text-fill: white;
+    -fx-background-radius: 10;
+    -fx-padding: 10 20;
+    -fx-min-width: 130px; /* Фиксированная ширина, чтобы не прыгали */
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-effect: dropshadow(three-pass-box, rgba(79,172,254,0.5), 10, 0, 0, 0);
+    -fx-translate-y: -1;
+}
+
+/* Поля ввода */
+.text-field {
+    -fx-background-color: #16213e;
+    -fx-text-fill: white;
+    -fx-border-color: #4facfe;
+    -fx-border-radius: 5;
+    -fx-padding: 8;
+}

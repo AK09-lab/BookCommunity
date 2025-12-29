@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="15" style="-fx-padding: 30; -fx-background-color: #1a1a2e;" xmlns:fx="http://javafx.com/fxml" fx:controller="com.bookapp.controllers.EditProfileController">
+    <Label text="Редактировать профиль" style="-fx-font-size: 22; -fx-font-weight: bold; -fx-text-fill: white;"/>
+
+    <Separator opacity="0.1"/>
+
+    <Label text="Статус:" style="-fx-text-fill: #4facfe;"/>
+    <TextField fx:id="statusField" styleClass="text-field"/>
+
+    <Label text="О себе:" style="-fx-text-fill: #4facfe;"/>
+    <TextArea fx:id="bioArea" prefHeight="100" wrapText="true" styleClass="text-area"/>
+
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Button text="📁 Сменить фото" onAction="#onSelectPhoto" styleClass="button"/>
+        <Label fx:id="pathLabel" text="Фото не выбрано" style="-fx-text-fill: #7f8c8d;"/>
+    </HBox>
+
+    <Region VBox.vgrow="ALWAYS"/>
+
+    <HBox spacing="15" alignment="CENTER">
+        <Button text="💾 Сохранить" onAction="#onSave" style="-fx-background-color: #2ecc71; -fx-text-fill: white;" prefWidth="150"/>
+        <Button text="❌ Отмена" onAction="#onCancel" style="-fx-background-color: #e74c3c; -fx-text-fill: white;" prefWidth="150"/>
+    </HBox>
+</VBox>

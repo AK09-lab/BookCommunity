@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="20" style="-fx-padding: 40; -fx-background-color: #1abc9c;" xmlns:fx="http://javafx.com/fxml" fx:controller="com.bookapp.controllers.AdminController">
+    <Label text="ГЛОБАЛЬНАЯ СТАТИСТИКА" style="-fx-text-fill: white; -fx-font-size: 20; -fx-font-weight: bold;"/>
+    <Separator/>
+    <VBox spacing="10" alignment="CENTER_LEFT">
+        <Label fx:id="totalUsersLabel" style="-fx-text-fill: white; -fx-font-size: 16;"/>
+        <Label fx:id="totalBooksLabel" style="-fx-text-fill: white; -fx-font-size: 16;"/>
+    </VBox>
+    <Label text="Доступно только авторизованным лицам" style="-fx-text-fill: #ecf0f1; -fx-font-size: 10;"/>
+</VBox>

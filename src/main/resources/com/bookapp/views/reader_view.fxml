@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.web.WebView?>
+
+<VBox spacing="15" style="-fx-padding: 20; -fx-background-color: #1a1a2e;"
+      xmlns:fx="http://javafx.com/fxml"
+      xmlns="http://javafx.com/javafx/17"
+      fx:controller="com.bookapp.controllers.ReaderController">
+
+    <HBox spacing="15" alignment="CENTER_LEFT">
+        <Button text="← К библиотеке" onAction="#onBack"
+                style="-fx-background-color: #4facfe; -fx-text-fill: white; -fx-cursor: hand;"/>
+        <Label fx:id="bookTitleLabel" style="-fx-font-size: 20; -fx-text-fill: #4facfe; -fx-font-weight: bold;"/>
+    </HBox>
+
+    <WebView fx:id="webView" VBox.vgrow="ALWAYS" />
+
+</VBox>
